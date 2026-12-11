@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-15T04:33:58.635332+00:00",
+  "generated_at": "2026-12-11T23:51:47.412053+00:00",
   "core_metrics": [
     "revenue",
     "net_income",
@@ -2832,7 +2832,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "033647e73f4aaaa39c625f4f0c8f1f2b6a9c8447b975f184418f6f103ca43729"
+      "dataset_sha256": "f91cfc6bda4b7df67569221f67cf096dccb8da03245d6f843a674e6c5409f815"
     },
     {
       "ticker": "GOOGL",
@@ -6021,7 +6021,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "9d44ea6eff6fbfcc32f9be50b2d79486bb7b27ef7ba8a93bc7af9226f7739dd6"
+      "dataset_sha256": "fab894111057ff141ae6d0b2e3ac44e003bfc94f7a12f0d5d6bb6ce00ba7edbe"
     },
     {
       "ticker": "GOOG",
@@ -9210,121 +9210,24 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "40e2f86e14864c716c7e0836fc2101b34963e5214923d05236782626d8673f27"
+      "dataset_sha256": "9b3b1909e653881862d2f74a1fc11aa19efc7877ac464bd4e416f309fa4c0564"
     },
     {
       "ticker": "NVDA",
       "cik": "0001045810",
       "currency": "USD",
       "quarters": 20,
-      "first_end": "2021-10-31",
-      "last_end": "2026-07-26",
+      "first_end": "2022-01-30",
+      "last_end": "2026-10-25",
       "core_complete": true,
       "errors": [],
       "cashflow": {
         "quarters": 20,
-        "first_end": "2021-10-31",
-        "last_end": "2026-07-26",
+        "first_end": "2022-01-30",
+        "last_end": "2026-10-25",
         "complete": true,
         "errors": [],
         "periods": [
-          {
-            "start": "2021-08-02",
-            "end": "2021-10-31",
-            "metrics": {
-              "ocf": {
-                "value": 1519000000.0,
-                "unit": "USD",
-                "filed": "2022-11-18",
-                "report_fiscal_year": 2023,
-                "reporting_basis": "US GAAP",
-                "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                "quality": "derived",
-                "lineage": [
-                  "YTD difference; stable reporting-vintage FY2023; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-22-000166|2021-02-01|2021-10-31|6075000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-22-000147|2021-02-01|2021-08-01|4556000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ]
-              },
-              "icf": {
-                "value": -4439000000.0,
-                "unit": "USD",
-                "filed": "2022-11-18",
-                "report_fiscal_year": 2023,
-                "reporting_basis": "US GAAP",
-                "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                "quality": "derived",
-                "lineage": [
-                  "YTD difference; stable reporting-vintage FY2023; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-22-000166|2021-02-01|2021-10-31|-8244000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-22-000147|2021-02-01|2021-08-01|-3805000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ]
-              },
-              "financing_cf": {
-                "value": -1420000000.0,
-                "unit": "USD",
-                "filed": "2022-11-18",
-                "report_fiscal_year": 2023,
-                "reporting_basis": "US GAAP",
-                "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                "quality": "derived",
-                "lineage": [
-                  "YTD difference; stable reporting-vintage FY2023; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-22-000166|2021-02-01|2021-10-31|2610000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-22-000147|2021-02-01|2021-08-01|4030000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ]
-              },
-              "capex": {
-                "value": 222000000.0,
-                "unit": "USD",
-                "filed": "2022-11-18",
-                "report_fiscal_year": 2023,
-                "reporting_basis": "US GAAP",
-                "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/nvda-20221030.htm",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/nvda-20220731.htm"
-                ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/nvda-20221030.htm",
-                "quality": "derived",
-                "lineage": [
-                  "YTD difference; stable reporting-vintage FY2023; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "disclosure:nvda.productive_assets|0001045810-22-000166|2021-02-01|2021-10-31|703000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/nvda-20221030.htm",
-                  "minus disclosure:nvda.productive_assets|0001045810-22-000147|2021-02-01|2021-08-01|481000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/nvda-20220731.htm"
-                ]
-              },
-              "sbc": {
-                "value": 559000000.0,
-                "unit": "USD",
-                "filed": "2022-11-18",
-                "report_fiscal_year": 2023,
-                "reporting_basis": "US GAAP",
-                "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                "quality": "derived",
-                "lineage": [
-                  "YTD difference; stable reporting-vintage FY2023; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:ShareBasedCompensation|0001045810-22-000166|2021-02-01|2021-10-31|1453000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-                  "minus us-gaap:ShareBasedCompensation|0001045810-22-000147|2021-02-01|2021-08-01|894000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/0001045810-22-000147-index.html"
-                ]
-              }
-            },
-            "fcf": 1297000000.0
-          },
           {
             "start": "2021-11-01",
             "end": "2022-01-30",
@@ -9471,7 +9374,7 @@
                 "lineage": [
                   "Reviewed consolidated cash flow row: Purchases related to property and equipment and intangible assets",
                   "USD millions; acquisition cash outflow displayed in parentheses; positive CapEx convention",
-                  "Original document SHA256: 6fab293ff19b776f7f9c5fac0028bcb041ebd865fef5d30ad402e4af3adc517b; current SHA256 97aaad2bbfe909ba5746be0cc27f89d956bac77be4c396f41fa68ef1a685b73f (values re-verified in document)"
+                  "Original document SHA256: 6fab293ff19b776f7f9c5fac0028bcb041ebd865fef5d30ad402e4af3adc517b; current SHA256 7d37fa38a091972ed2841998605ba13391896f969552416b479f5f5b6074806b (values re-verified in document)"
                 ]
               },
               "sbc": {
@@ -10651,91 +10554,91 @@
               "ocf": {
                 "value": 23751000000.0,
                 "unit": "USD",
-                "filed": "2025-11-19",
-                "report_fiscal_year": 2026,
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
                 "reporting_basis": "US GAAP",
                 "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                 "quality": "derived",
                 "lineage": [
-                  "YTD difference; stable reporting-vintage FY2026; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-25-000230|2025-01-27|2025-10-26|66530000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-25-000209|2025-01-27|2025-07-27|42779000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-26-000101|2025-01-27|2025-10-26|66530000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-26-000075|2025-01-27|2025-07-27|42779000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ]
               },
               "icf": {
                 "value": -9024000000.0,
                 "unit": "USD",
-                "filed": "2025-11-19",
-                "report_fiscal_year": 2026,
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
                 "reporting_basis": "US GAAP",
                 "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                 "quality": "derived",
                 "lineage": [
-                  "YTD difference; stable reporting-vintage FY2026; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-25-000230|2025-01-27|2025-10-26|-21367000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-25-000209|2025-01-27|2025-07-27|-12343000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-26-000101|2025-01-27|2025-10-26|-21367000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-26-000075|2025-01-27|2025-07-27|-12343000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ]
               },
               "financing_cf": {
                 "value": -14880000000.0,
                 "unit": "USD",
-                "filed": "2025-11-19",
-                "report_fiscal_year": 2026,
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
                 "reporting_basis": "US GAAP",
                 "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                 "quality": "derived",
                 "lineage": [
-                  "YTD difference; stable reporting-vintage FY2026; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-25-000230|2025-01-27|2025-10-26|-42266000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "minus us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-25-000209|2025-01-27|2025-07-27|-27386000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-26-000101|2025-01-27|2025-10-26|-42266000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-26-000075|2025-01-27|2025-07-27|-27386000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ]
               },
               "capex": {
                 "value": 1636000000.0,
                 "unit": "USD",
-                "filed": "2025-11-19",
-                "report_fiscal_year": 2026,
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
                 "reporting_basis": "US GAAP",
                 "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                 "quality": "derived",
                 "lineage": [
-                  "YTD difference; stable reporting-vintage FY2026; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:PaymentsToAcquireProductiveAssets|0001045810-25-000230|2025-01-27|2025-10-26|4758000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "minus us-gaap:PaymentsToAcquireProductiveAssets|0001045810-25-000209|2025-01-27|2025-07-27|3122000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:PaymentsToAcquireProductiveAssets|0001045810-26-000101|2025-01-27|2025-10-26|4758000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:PaymentsToAcquireProductiveAssets|0001045810-26-000075|2025-01-27|2025-07-27|3122000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ]
               },
               "sbc": {
                 "value": 1654000000.0,
                 "unit": "USD",
-                "filed": "2025-11-19",
-                "report_fiscal_year": 2026,
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
                 "reporting_basis": "US GAAP",
                 "source_refs": [
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ],
-                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                 "quality": "derived",
                 "lineage": [
-                  "YTD difference; stable reporting-vintage FY2026; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
-                  "us-gaap:ShareBasedCompensation|0001045810-25-000230|2025-01-27|2025-10-26|4753000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                  "minus us-gaap:ShareBasedCompensation|0001045810-25-000209|2025-01-27|2025-07-27|3099000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html"
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:ShareBasedCompensation|0001045810-26-000101|2025-01-27|2025-10-26|4753000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:ShareBasedCompensation|0001045810-26-000075|2025-01-27|2025-07-27|3099000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
                 ]
               }
             },
@@ -10996,6 +10899,103 @@
               }
             },
             "fcf": 21400000000.0
+          },
+          {
+            "start": "2026-07-27",
+            "end": "2026-10-25",
+            "metrics": {
+              "ocf": {
+                "value": 48254000000.0,
+                "unit": "USD",
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
+                "reporting_basis": "US GAAP",
+                "source_refs": [
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ],
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                "quality": "derived",
+                "lineage": [
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-26-000101|2026-01-26|2026-10-25|122675000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInOperatingActivities|0001045810-26-000075|2026-01-26|2026-07-26|74421000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ]
+              },
+              "icf": {
+                "value": -10740000000.0,
+                "unit": "USD",
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
+                "reporting_basis": "US GAAP",
+                "source_refs": [
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ],
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                "quality": "derived",
+                "lineage": [
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-26-000101|2026-01-26|2026-10-25|-45864000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInInvestingActivities|0001045810-26-000075|2026-01-26|2026-07-26|-35124000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ]
+              },
+              "financing_cf": {
+                "value": -30868000000.0,
+                "unit": "USD",
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
+                "reporting_basis": "US GAAP",
+                "source_refs": [
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ],
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                "quality": "derived",
+                "lineage": [
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-26-000101|2026-01-26|2026-10-25|-58327000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:NetCashProvidedByUsedInFinancingActivities|0001045810-26-000075|2026-01-26|2026-07-26|-27459000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ]
+              },
+              "capex": {
+                "value": 4422000000.0,
+                "unit": "USD",
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
+                "reporting_basis": "US GAAP",
+                "source_refs": [
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ],
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                "quality": "derived",
+                "lineage": [
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:PaymentsToAcquireProductiveAssets|0001045810-26-000101|2026-01-26|2026-10-25|8856000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:PaymentsToAcquireProductiveAssets|0001045810-26-000075|2026-01-26|2026-07-26|4434000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ]
+              },
+              "sbc": {
+                "value": 2088000000.0,
+                "unit": "USD",
+                "filed": "2026-12-09",
+                "report_fiscal_year": 2027,
+                "reporting_basis": "US GAAP",
+                "source_refs": [
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ],
+                "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                "quality": "derived",
+                "lineage": [
+                  "YTD difference; stable reporting-vintage FY2027; US GAAP; matching fiscal start, tag and unit; no amended or conflicting operand values",
+                  "us-gaap:ShareBasedCompensation|0001045810-26-000101|2026-01-26|2026-10-25|6042000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                  "minus us-gaap:ShareBasedCompensation|0001045810-26-000075|2026-01-26|2026-07-26|3954000000.0|https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                ]
+              }
+            },
+            "fcf": 43832000000.0
           }
         ],
         "annual_checks": [
@@ -11147,20 +11147,6 @@
         "complete": true,
         "errors": [],
         "periods": [
-          {
-            "start": "2021-08-02",
-            "end": "2021-10-31",
-            "gross_profit": 4631000000.0,
-            "revenue": 7103000000.0,
-            "margin_pct": 65.19780374489652,
-            "unit": "USD",
-            "tag": "us-gaap:GrossProfit",
-            "quality": "reported",
-            "filed": "2022-11-18",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-            "source_refs": [],
-            "lineage": []
-          },
           {
             "start": "2021-11-01",
             "end": "2022-01-30",
@@ -11408,8 +11394,8 @@
             "unit": "USD",
             "tag": "us-gaap:GrossProfit",
             "quality": "reported",
-            "filed": "2025-11-19",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+            "filed": "2026-12-09",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
             "source_refs": [],
             "lineage": []
           },
@@ -11459,6 +11445,20 @@
             "quality": "reported",
             "filed": "2026-08-26",
             "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+            "source_refs": [],
+            "lineage": []
+          },
+          {
+            "start": "2026-07-27",
+            "end": "2026-10-25",
+            "gross_profit": 86676000000.0,
+            "revenue": 115844000000.0,
+            "margin_pct": 74.8213114188046,
+            "unit": "USD",
+            "tag": "us-gaap:GrossProfit",
+            "quality": "reported",
+            "filed": "2026-12-09",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
             "source_refs": [],
             "lineage": []
           }
@@ -11547,45 +11547,6 @@
         }
       ],
       "periods": [
-        {
-          "start": "2021-08-02",
-          "end": "2021-10-31",
-          "metrics": {
-            "revenue": {
-              "value": 7103000000.0,
-              "unit": "USD",
-              "filed": "2022-11-18",
-              "accession": "0001045810-22-000166",
-              "tag": "us-gaap:Revenues",
-              "basis": "0001045810:consolidated-revenue",
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-              "quality": "reported"
-            },
-            "net_income": {
-              "value": 2464000000.0,
-              "unit": "USD",
-              "filed": "2022-11-18",
-              "accession": "0001045810-22-000166",
-              "tag": "us-gaap:NetIncomeLoss",
-              "basis": null,
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-              "quality": "reported"
-            },
-            "eps": {
-              "value": 0.97,
-              "unit": "USD/shares",
-              "filed": "2022-11-18",
-              "accession": "0001045810-22-000166",
-              "tag": "us-gaap:EarningsPerShareDiluted",
-              "basis": null,
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/0001045810-22-000166-index.html",
-              "quality": "reported"
-            }
-          },
-          "missing_optional": [
-            "shares"
-          ]
-        },
         {
           "start": "2021-11-01",
           "end": "2022-01-30",
@@ -12178,31 +12139,31 @@
             "revenue": {
               "value": 57006000000.0,
               "unit": "USD",
-              "filed": "2025-11-19",
-              "accession": "0001045810-25-000230",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
               "tag": "us-gaap:Revenues",
               "basis": "0001045810:consolidated-revenue",
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
               "quality": "reported"
             },
             "net_income": {
               "value": 31910000000.0,
               "unit": "USD",
-              "filed": "2025-11-19",
-              "accession": "0001045810-25-000230",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
               "tag": "us-gaap:NetIncomeLoss",
               "basis": null,
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
               "quality": "reported"
             },
             "eps": {
               "value": 1.3,
               "unit": "USD/shares",
-              "filed": "2025-11-19",
-              "accession": "0001045810-25-000230",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
               "tag": "us-gaap:EarningsPerShareDiluted",
               "basis": null,
-              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
               "quality": "reported"
             }
           },
@@ -12326,6 +12287,45 @@
           "missing_optional": [
             "shares"
           ]
+        },
+        {
+          "start": "2026-07-27",
+          "end": "2026-10-25",
+          "metrics": {
+            "revenue": {
+              "value": 115844000000.0,
+              "unit": "USD",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "tag": "us-gaap:Revenues",
+              "basis": "0001045810:consolidated-revenue",
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+              "quality": "reported"
+            },
+            "net_income": {
+              "value": 65287000000.0,
+              "unit": "USD",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "tag": "us-gaap:NetIncomeLoss",
+              "basis": null,
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+              "quality": "reported"
+            },
+            "eps": {
+              "value": 2.7,
+              "unit": "USD/shares",
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "tag": "us-gaap:EarningsPerShareDiluted",
+              "basis": null,
+              "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+              "quality": "reported"
+            }
+          },
+          "missing_optional": [
+            "shares"
+          ]
         }
       ],
       "missing_optional_counts": {
@@ -12343,7 +12343,7 @@
         "sbc": 0,
         "shares": 15
       },
-      "dataset_sha256": "44564cb0e7b2ca803840b8d338c2c7f84a4839e02905ac57fc5616fc60e96339"
+      "dataset_sha256": "333468a2af48701bf415082675ab561a0baeaece58d18c4a6fbbf58b17da2d1e"
     },
     {
       "ticker": "AMD",
@@ -15442,7 +15442,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "9874b0bd970373dbd63d4e9f57897f433f6b190af615873d9539d1acf03188d8"
+      "dataset_sha256": "dc8982df4d7462ed550418ea3d6f2e7bedab51e27730f0788feb9d7b095b7d58"
     },
     {
       "ticker": "TSM",
@@ -15573,7 +15573,7 @@
                 "lineage": [
                   "Net cash generated by operating activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 8a2d3a99bff27bf3b68c1ad99747f2b8c58988ebd4b9558237d4ac8bd2f7e824"
+                  "Original document SHA256: ea9a978c53e6bb8a8d4e68e7504a399694028a55509a5cea2594781fb0474455"
                 ]
               },
               "icf": {
@@ -15588,7 +15588,7 @@
                 "lineage": [
                   "Net cash used in investing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 8a2d3a99bff27bf3b68c1ad99747f2b8c58988ebd4b9558237d4ac8bd2f7e824"
+                  "Original document SHA256: ea9a978c53e6bb8a8d4e68e7504a399694028a55509a5cea2594781fb0474455"
                 ]
               },
               "financing_cf": {
@@ -15603,7 +15603,7 @@
                 "lineage": [
                   "Net cash used in financing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 8a2d3a99bff27bf3b68c1ad99747f2b8c58988ebd4b9558237d4ac8bd2f7e824"
+                  "Original document SHA256: ea9a978c53e6bb8a8d4e68e7504a399694028a55509a5cea2594781fb0474455"
                 ]
               },
               "capex": {
@@ -15618,7 +15618,7 @@
                 "lineage": [
                   "Payments for acquisition of property, plant and equipment",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 8a2d3a99bff27bf3b68c1ad99747f2b8c58988ebd4b9558237d4ac8bd2f7e824"
+                  "Original document SHA256: ea9a978c53e6bb8a8d4e68e7504a399694028a55509a5cea2594781fb0474455"
                 ]
               },
               "sbc": {
@@ -15633,7 +15633,7 @@
                 "lineage": [
                   "Share-based compensation",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 8a2d3a99bff27bf3b68c1ad99747f2b8c58988ebd4b9558237d4ac8bd2f7e824"
+                  "Original document SHA256: ea9a978c53e6bb8a8d4e68e7504a399694028a55509a5cea2594781fb0474455"
                 ]
               }
             },
@@ -15946,7 +15946,7 @@
                 "lineage": [
                   "Net cash generated by operating activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 9b686bdaba1ac36747aaafc38d72e7754d8ed32165921307e556c144e0350c5f"
+                  "Original document SHA256: 83155aece901a39330f37e1b9ab854f1a6974d1127d2a4c5ea339318c6cc2c73"
                 ]
               },
               "icf": {
@@ -15961,7 +15961,7 @@
                 "lineage": [
                   "Net cash used in investing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 9b686bdaba1ac36747aaafc38d72e7754d8ed32165921307e556c144e0350c5f"
+                  "Original document SHA256: 83155aece901a39330f37e1b9ab854f1a6974d1127d2a4c5ea339318c6cc2c73"
                 ]
               },
               "financing_cf": {
@@ -15976,7 +15976,7 @@
                 "lineage": [
                   "Net cash used in financing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 9b686bdaba1ac36747aaafc38d72e7754d8ed32165921307e556c144e0350c5f"
+                  "Original document SHA256: 83155aece901a39330f37e1b9ab854f1a6974d1127d2a4c5ea339318c6cc2c73"
                 ]
               },
               "capex": {
@@ -15991,7 +15991,7 @@
                 "lineage": [
                   "Payments for acquisition of property, plant and equipment",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 9b686bdaba1ac36747aaafc38d72e7754d8ed32165921307e556c144e0350c5f"
+                  "Original document SHA256: 83155aece901a39330f37e1b9ab854f1a6974d1127d2a4c5ea339318c6cc2c73"
                 ]
               },
               "sbc": {
@@ -16006,7 +16006,7 @@
                 "lineage": [
                   "Share-based compensation",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 9b686bdaba1ac36747aaafc38d72e7754d8ed32165921307e556c144e0350c5f"
+                  "Original document SHA256: 83155aece901a39330f37e1b9ab854f1a6974d1127d2a4c5ea339318c6cc2c73"
                 ]
               }
             },
@@ -16319,7 +16319,7 @@
                 "lineage": [
                   "Net cash generated by operating activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 751a9346ee994c23c52a8f97ceb3e47ed7a94aa33f7096704aaf54b2353a44dd"
+                  "Original document SHA256: 63b03e22b3202e6bae0390c396587cdfa6279b8a280ff341adcad1e7b21ba412"
                 ]
               },
               "icf": {
@@ -16334,7 +16334,7 @@
                 "lineage": [
                   "Net cash used in investing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 751a9346ee994c23c52a8f97ceb3e47ed7a94aa33f7096704aaf54b2353a44dd"
+                  "Original document SHA256: 63b03e22b3202e6bae0390c396587cdfa6279b8a280ff341adcad1e7b21ba412"
                 ]
               },
               "financing_cf": {
@@ -16349,7 +16349,7 @@
                 "lineage": [
                   "Net cash used in financing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 751a9346ee994c23c52a8f97ceb3e47ed7a94aa33f7096704aaf54b2353a44dd"
+                  "Original document SHA256: 63b03e22b3202e6bae0390c396587cdfa6279b8a280ff341adcad1e7b21ba412"
                 ]
               },
               "capex": {
@@ -16364,7 +16364,7 @@
                 "lineage": [
                   "Payments for acquisition of property, plant and equipment",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 751a9346ee994c23c52a8f97ceb3e47ed7a94aa33f7096704aaf54b2353a44dd"
+                  "Original document SHA256: 63b03e22b3202e6bae0390c396587cdfa6279b8a280ff341adcad1e7b21ba412"
                 ]
               },
               "sbc": {
@@ -16379,7 +16379,7 @@
                 "lineage": [
                   "Share-based compensation",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: 751a9346ee994c23c52a8f97ceb3e47ed7a94aa33f7096704aaf54b2353a44dd"
+                  "Original document SHA256: 63b03e22b3202e6bae0390c396587cdfa6279b8a280ff341adcad1e7b21ba412"
                 ]
               }
             },
@@ -16692,7 +16692,7 @@
                 "lineage": [
                   "Net cash generated by operating activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "icf": {
@@ -16707,7 +16707,7 @@
                 "lineage": [
                   "Net cash used in investing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "financing_cf": {
@@ -16722,7 +16722,7 @@
                 "lineage": [
                   "Net cash used in financing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "capex": {
@@ -16737,7 +16737,7 @@
                 "lineage": [
                   "Payments for acquisition of property, plant and equipment",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "sbc": {
@@ -16752,7 +16752,7 @@
                 "lineage": [
                   "Share-based compensation",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               }
             },
@@ -17065,7 +17065,7 @@
                 "lineage": [
                   "Net cash generated by operating activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "icf": {
@@ -17080,7 +17080,7 @@
                 "lineage": [
                   "Net cash used in investing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "financing_cf": {
@@ -17095,7 +17095,7 @@
                 "lineage": [
                   "Net cash used in financing activities",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "capex": {
@@ -17110,7 +17110,7 @@
                 "lineage": [
                   "Payments for acquisition of property, plant and equipment",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               },
               "sbc": {
@@ -17125,7 +17125,7 @@
                 "lineage": [
                   "Share-based compensation",
                   "Consolidated TIFRS; NTD thousands × 1000",
-                  "Original document SHA256: f6c8060f45027e6ddf0e3f9408baf1ff5908d4b2caaa2b132bf3f95f84e30f9f"
+                  "Original document SHA256: cce39c043f23a16c6ad63f80af3e5b9109422dec1a601fa3a0cdbe29ee478a12"
                 ]
               }
             },
@@ -18656,7 +18656,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "46d8d72a3c51ecf4c577378c1dda869e03774d5eda9832f66f6da49d6dbe6088"
+      "dataset_sha256": "9f79b468d25ffa6c118491aaf43d4ecf3a64f8dcfb684da29af18b970997aa63"
     },
     {
       "ticker": "MSFT",
@@ -21400,7 +21400,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "5f0ac7e86a5dfd30ccfce5b2570986a2096901b21351ce9c55a21dd98281feec"
+      "dataset_sha256": "c041fbb6c7b620a59b068ed48512b62018d790bafb5f1771dbed5182958d32c2"
     },
     {
       "ticker": "AAPL",
@@ -24534,7 +24534,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "39011bff14a0be0fff019e73713af8fbdbf10f8d2a6a4a86da29abc2692d6efa"
+      "dataset_sha256": "6f59c556e29d1c983ebfff5a9a413e1db7f77fb96f9bf30ef63d855c99a784b0"
     },
     {
       "ticker": "AMZN",
@@ -27948,7 +27948,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "13748529a1bdcefc8a62483d5a14a37fd1016ea2f3ace87c4cb418473da0c922"
+      "dataset_sha256": "5ff4f4dd50a6c3e803ce66e5280514c021265ed5f54bca7db490649065c7f11e"
     },
     {
       "ticker": "META",
@@ -31181,7 +31181,7 @@
         "sbc": 0,
         "shares": 20
       },
-      "dataset_sha256": "829615136fac30305848ba14c878c38b227636c244009a0dfef59e95813d94c6"
+      "dataset_sha256": "94d5bb771b9b92971459f59d828550ea130764e1474d397bed075b89dc0ae53c"
     },
     {
       "ticker": "PLTR",
@@ -34282,7 +34282,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "edbfc49ea747fc5aa6f95c3203e264e97071951e1d0830050d31029428bb2f3b"
+      "dataset_sha256": "a6ff1afb2093165cfe7702cd00bd2fc7d61d5d7be4fe15ca953a8727dd58e41a"
     },
     {
       "ticker": "MU",
@@ -37416,7 +37416,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "2c5bba0c8435416a84b8246f24ccfb00f27286e70884a2c96b1403d7fd101ce8"
+      "dataset_sha256": "c54d3711a35c25795f623f2bd7c97d9da0470ca73ed25e669fc5cb63bf40fb52"
     },
     {
       "ticker": "TSLA",
@@ -40524,7 +40524,7 @@
         "sbc": 0,
         "shares": 0
       },
-      "dataset_sha256": "c6bcc14b159ffcc1ebed45f222fc34a88fabbec5d4961c0fa19561067135136b"
+      "dataset_sha256": "9f06d651f50e1dc154ed5227a1ec9a244598d076ab901baf8b219c98358c794a"
     }
   ]
 }
